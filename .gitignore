@@ -1,0 +1,39 @@
+# === IDEs ===
+# PyCharm
+.idea/
+*.iws
+out/
+
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv
+env/
+venv/
+ENV/
+
+# === ESP32 & Embedded ===
+# Si usas PlatformIO
+.pio/
+build/
+
+#Arduino IDE
+*.temp
+*.lpp
+.gcc-flags.json
+
+# === Sistema ===
+.DS_Store
+Thumbs.db
+*.bak
+*.tmp
